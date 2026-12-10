@@ -6,6 +6,11 @@
 - Docker Compose
 ## Build and start the application
 
+The Django server is explicitly configured to listen
+on port 8080 instead of the default port 8000.
+
+Access the application at http://localhost:8080/
+
 Run the following command from the project directory:
 
 ```bash
